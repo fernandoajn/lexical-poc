@@ -60,6 +60,25 @@
   color: #d32f2f;
 }
 
+.action-btn.recording {
+  background: #ffebee;
+  border-color: #f44336;
+  color: #d32f2f;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(244, 67, 54, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0);
+  }
+}
+
 .action-icon {
   font-size: 14px;
   line-height: 1;
