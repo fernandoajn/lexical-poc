@@ -1,0 +1,89 @@
+.actions-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-top: 1px solid #e0e0e0;
+}
+
+.actions-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.actions-divider {
+  width: 1px;
+  height: 24px;
+  background: #ddd;
+  margin: 0 4px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+  color: #444;
+  transition: all 0.15s;
+}
+
+.action-btn:hover:not(:disabled) {
+  background: #f0f0f0;
+  border-color: #ccc;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.action-btn.toggle {
+  min-width: 100px;
+}
+
+.action-btn.toggle.active {
+  background: #e3f2fd;
+  border-color: #1976d2;
+  color: #1976d2;
+}
+
+.action-btn.danger:hover:not(:disabled) {
+  background: #ffebee;
+  border-color: #f44336;
+  color: #d32f2f;
+}
+
+.action-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.action-label {
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .actions-toolbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .action-label {
+    display: none;
+  }
+
+  .action-btn {
+    padding: 8px;
+  }
+
+  .action-btn.toggle {
+    min-width: auto;
+  }
+}
